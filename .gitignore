@@ -1,0 +1,8 @@
+build/
+*.log
+*.obj
+*.exe
+*.pdb
+*.user
+*.vs/
+.DS_Store
