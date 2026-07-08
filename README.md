@@ -43,3 +43,7 @@ int main() {
 - `src/logger.cpp` — logger implementation
 - `examples/example.cpp` — sample usage
 - `tests/` — unit tests
+
+## Architecture notes
+
+A class diagram and concise architecture overview are available in [docs/architecture.md](docs/architecture.md).
